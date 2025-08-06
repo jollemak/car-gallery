@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/styles.css">
+    <title>Car Model</title>
+</head>
+
+<body>
+    <style>
+        img {
+            width: 600px;
+            height: auto;
+            border-radius: 60px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            box-shadow: gray;
+
+        }
+
+        .model-img {
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        .model-name h1 {
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-size: 2.5rem;
+        }
+
+        .car-details {
+            width: 400px;
+            justify-self: center;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-size: 20px;
+        }
+
+        .car-links {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+
+        .car-links a {
+            color: teal;
+            padding: 0 5px;
+            font-size: 20px;
+        }
+    </style>
+    <header>
+        <a href="http://localhost:8080">
+            <h1>Cars Viewer</h1>
+        </a>
+    </header>
+
+
+    <div class="back-link">
+        <a href="http://localhost:8080">
+            <h4>Back to main page</h4>
+        </a>
+    </div>
+
+    <div class="model-img"><img src="http://localhost:3000/api/images/{{.Model.Image}}"></div>
+    <div class="car-details">
+        <div class="model-name">
+            <h1>{{.Model.Name}}</h1>
+        </div>
+<div class="car-links">
+    <a href="https://wikipedia.org/wiki/{{.Model.Name}}" target="_blank">Wikipedia</a> |
+    <a href="https://www.youtube.com/results?search_query={{.Model.Name}}+review" target="_blank">YouTube</a>
+</div>
+
+        
+
+        <h2>Details:</h2>
+        <p><strong>Year:</strong> {{.Model.Year}} </p>
+        <p><strong>Category:</strong> {{.Category.Name}}</p>
+        <p><strong>Manufacturer:</strong> {{.Manufacturer.Name}} </p>
+        <p><strong>Country:</strong> {{.Manufacturer.Country}} </p>
+        <p><strong>Founding year:</strong> {{.Manufacturer.FoundingYear}} </p>
+
+        <h3>Specifications:</h3>
+        <p><strong>Engine:</strong> {{.Model.Specifications.Engine}}</p>
+        <p><strong>Horsepower:</strong> {{.Model.Specifications.Horsepower}}</p>
+        <p><strong>Transmission:</strong> {{.Model.Specifications.Transmission}}</p>
+        <p><strong>Drivetrain:</strong> {{.Model.Specifications.Drivetrain}}</p>
+
+    </div>
+    
+</body>
+
+</html>

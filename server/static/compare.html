@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="static/compare.css">
+    <title>Compare</title>
+</head>
+
+<body>
+
+    <header>
+        <a href="http://localhost:8080">
+            <h1>Cars Viewer</h1>
+        </a>
+    </header>
+
+    {{if .Models}}
+    <div class="back-link">
+        <a href="http://localhost:8080">
+            <h4>Back to main page</h4>
+        </a>
+    </div>
+    <h2>Comparing:</h2>
+
+
+    <div class="cars-wrapper">
+        {{range .Models}}
+        <div class="car-card">
+            <div car-img><img src="http://localhost:3000/api/images/{{.Image}}" alt="{{.Name}}"></div>
+
+           
+           <a href="https://www.youtube.com/results?search_query={{.Name}}+review" target="_blank">Youtube review</a>
+           
+
+            <div class="car-details">
+                <h2 style="font-size: 2rem;">{{.Name}}</h2>
+                <p><strong>Category:</strong> {{.Category.Name}}</p>
+                <p><strong>Year:</strong> {{.Year}} </p>
+                <p><strong>Engine:</strong> {{.Specifications.Engine}}</p>
+                <p><strong>Horsepower:</strong> {{.Specifications.Horsepower}}</p>
+                <p><strong>Transmission:</strong> {{.Specifications.Transmission}}</p>
+                <p><strong>Drivetrain:</strong> {{.Specifications.Drivetrain}}</p>
+                <p><strong>Manufacturer:</strong> {{.Manufacturer.Name}} </p>
+                <p><strong>Country:</strong> {{.Manufacturer.Country}} </p>
+                <p><strong>Founding year:</strong> {{.Manufacturer.FoundingYear}} </p>
+            </div>
+
+        </div>
+
+        {{end}}
+
+    </div>
+
+
+    {{else}}
+    <div class="back-link">
+        <a href="http://localhost:8080">
+            <h4>Back to main page</h4>
+        </a>
+    </div>
+    <div class="compare">
+        <h2>No cars to compare</h2>
+        <div class="cartoon-car">
+            <img src="static/imgs/cartoon-car.png" alt="cartoon-car">
+        </div>
+
+        {{end}}
+    </div>
+
+
+
+</body>
+
+</html>

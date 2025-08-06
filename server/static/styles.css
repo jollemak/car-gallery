@@ -1,0 +1,300 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+.img-container {
+    text-align: center;
+    margin-bottom: 20px;
+    width: 250px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+}
+
+.img-container img {
+    width: 100%;
+    height: 150px;
+    display: block;
+    margin: 0 auto;
+    border-radius: 20px;
+
+
+}
+
+.img-description {
+    font-size: 19px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(0, 0, 0);
+    margin-top: 5px;
+
+}
+
+header {
+    width: 350px;
+    justify-self: center;
+}
+
+.back-link {
+    width: 200px;
+    justify-self: center;
+}
+
+.back-link h4{
+    font-size: 1.3rem;
+}
+
+header h1 {
+    text-align: center;
+    font-family: Anton;
+    font-size: 3.5rem;
+}
+
+h1 {
+    text-align: center;
+    font-family: Anton;
+    font-size: 3.5rem;
+
+}
+
+.model {
+    text-align: center;
+}
+
+.car-details {
+    text-align: center;
+}
+
+.search {
+    text-align: center;
+    height: 20px;
+
+    padding-bottom: 20px;
+}
+
+.search-button {
+    margin: 8px 0;
+
+}
+
+.parent-container {
+    justify-items: center;
+}
+
+
+.filters-container {
+    justify-content: center;
+    display: block;
+    align-items: center;
+
+}
+
+.filters {
+    justify-content: center;
+    /* Allow it to grow more than favourites */
+    max-width: 600px;
+    /* Adjust as needed */
+    text-align: center;
+    padding: 25px;
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    background-color: #fff;
+    /* Optional: Add a white background */
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px;
+
+
+}
+
+
+.compare-form {
+    padding-top: 30px;
+    margin-top: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+    max-width: 1250px;
+
+}
+
+
+
+
+
+h4 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+a {
+    color: rgb(57, 155, 155);
+    text-align: center;
+    width: 300px;
+}
+
+a:hover {
+    color: rgb(48, 112, 112);
+
+}
+
+a:link {
+    text-decoration: none;
+}
+
+input[type=checkbox] {
+    width: 25px;
+    height: 25px;
+}
+
+.button-container {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.button-container button {
+    background-color: rgb(33, 89, 243);
+}
+
+.button-container button:hover {
+    background-color: rgb(7, 52, 177);
+}
+
+img {
+    width: 800px;
+    height: auto;
+    max-width: 100%;
+    align-self: center;
+    text-align: center;
+    margin: 0 250px 0;
+}
+
+button {
+    background-color: rgb(25, 146, 146);
+    border: none;
+    color: white;
+    padding: 8px 15px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+    margin: 4px 2px;
+    transition-duration: 0.4s;
+    cursor: pointer;
+    border-radius: 8px;
+    width: 90px;
+
+}
+
+button:hover {
+    background-color: rgb(48, 112, 112);
+    color: white;
+}
+
+.page-button {
+    background-color: rgb(25, 146, 146);
+    border: none;
+    color: white;
+    padding: 7px 0px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+    margin: 4px 2px;
+    transition-duration: 0.4s;
+    cursor: pointer;
+    border-radius: 8px;
+    width: 90px;
+
+}
+
+/* Default light mode */
+body {
+    --bg-color: #ffffff;
+    --text-color: #333333;
+    --card-bg: #f5f5f5;
+    --border-color: #dddddd;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: all 0.3s ease;
+}
+
+/* Dark mode styles */
+body.dark-mode {
+    --bg-color: #121212;
+    --text-color: #f5f5f5;
+    --card-bg: #1e1e1e;
+    --border-color: #333333;
+}
+
+/* Apply variables to elements */
+.filters,
+.img-container {
+    background-color: var(--card-bg);
+    border-color: var(--border-color);
+}
+
+/* Toggle button styling */
+.toggle-label {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    cursor: pointer;
+    font-size: 24px;
+    z-index: 100;
+    color: var(--text-color);
+}
+
+/* Default light mode styles for img-description */
+.img-description {
+    color: rgb(0, 0, 0);
+    /* Your existing light mode color */
+    transition: color 0.3s ease;
+    /* Smooth transition */
+}
+
+/* Dark mode override */
+body.dark-mode .img-description {
+    color: #ffffff !important;
+    /* Force white in dark mode */
+}
+
+
+/* Favorite model highlight */
+.img-container.favorite-model {
+    border: 2px solid gold;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+    position: relative;
+}
+
+.model-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: gold;
+    color: #333;
+    padding: 3px 8px;
+    border-radius: 15px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Optional: Add animation for attention */
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(255, 215, 0, 0.4);
+    }
+
+    70% {
+        box-shadow: 0 0 0 10px rgba(255, 215, 0, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(255, 215, 0, 0);
+    }
+}
+
+.img-container.favorite-model {
+    animation: pulse 2s infinite;
+}
+
+
+
